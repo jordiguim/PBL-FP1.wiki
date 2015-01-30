@@ -11,12 +11,12 @@ La Unin Europea en referencia a la sociedad del conocimiento como contexto, ha
 ¥ Pensamineto crtico
 ¥ Creatividad
 ¥ Capacidad de iniciativa
-¥ Resolucin de problemas
-¥ Evaluacin de riesgo
+¥ Resolución de problemas
+¥ Evaluación de riesgo
 ¥ Toma de decisiones
 ¥ Gestin constructiva de los sentimientos
 En este marco establece ocho competencias clave, que son las siguientes:
-1. Comunicacin el lengua materna
+1. Comunicación el lengua materna
 2. Comunicacin en lenguas extrangeras
 3. Competencia matemtica y competencias bsicas en ciencia y tecnologa
 4. Competencia digital
